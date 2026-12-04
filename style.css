@@ -9,3 +9,6 @@ h1{font-size:2.3rem;margin:.4em 0 .1em}h2{margin-top:1.8em;font-size:1.4rem}
 @media (max-width:640px){.hero{flex-direction:column;align-items:stretch;gap:16px}.hero-photo{width:100%;max-width:400px;margin:0 auto}}
 ul.links{padding-left:20px}ul.links li{margin:.35em 0}
 footer{padding:30px 20px 50px;color:#56627a;font:14px system-ui,sans-serif}
+
+.hero-fig{margin:0;flex:0 0 auto;width:300px;max-width:100%}.hero-fig .hero-photo{width:100%}.hero-fig figcaption{margin-top:8px;font-size:13px;line-height:1.4;text-align:center;color:#555}
+@media (max-width:640px){.hero-fig{width:100%;max-width:400px;margin:0 auto}}
