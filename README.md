@@ -9,6 +9,12 @@ Static HTML, no build step. Files: `index.html`, `about.html`, `links.html`, `st
 ## Guides by Danielle Lemons
 Plain-language guides for small-business owners on phones, IT, websites and operations. All guides: https://danielle-lemons.github.io/writing.html
 
+- [A Password Manager Your Team Will Actually Use](https://danielle-lemons.github.io/guide-password-manager-your-team-will-actually-use.html)
+- [Shared Mailboxes and Phone Lines: Who Answers When Someone Is Out](https://danielle-lemons.github.io/guide-shared-mailboxes-and-phone-lines-who-answers-when.html)
+- [Video Calls That Start on Time: A Checklist for the Conference Room](https://danielle-lemons.github.io/guide-video-calls-that-start-on-time-checklist.html)
+- [Backup Power for the Small Office: What a UPS Covers and What It Doesn't](https://danielle-lemons.github.io/guide-backup-power-for-small-office-what-ups-covers.html)
+- [Voicemail Greetings That Help Callers Get What They Need](https://danielle-lemons.github.io/guide-voicemail-greetings-that-help-callers-get-what-they.html)
+- [Why Your Business Email Lands in the Spam Folder](https://danielle-lemons.github.io/guide-why-your-business-email-lands-in-spam-folder.html)
 - [A Fifteen-Minute Weekly Huddle That People Keep](https://danielle-lemons.github.io/guide-fifteen-minute-weekly-huddle-that-people-keep.html)
 - [Wi-Fi Dead Spots: Walk the Floor Before You Buy Anything](https://danielle-lemons.github.io/guide-wi-fi-dead-spots-walk-floor-before-you.html)
 - [Hold Music and Recorded Messages That Keep Callers Patient](https://danielle-lemons.github.io/guide-hold-music-and-recorded-messages-that-keep-callers.html)
