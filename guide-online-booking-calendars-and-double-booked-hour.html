@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>Online Booking Calendars and the Double-Booked Hour, by Danielle Lemons</title>
+<meta name="description" content="A booking page that accepts appointments the calendar cannot honor creates an apology loop. Set the rules in the calendar before the website takes the first...">
+<link rel="canonical" href="https://danielle-lemons.github.io/guide-online-booking-calendars-and-double-booked-hour.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Online Booking Calendars and the Double-Booked Hour, by Danielle Lemons">
+<meta property="og:description" content="A booking page that accepts appointments the calendar cannot honor creates an apology loop. Set the rules in the calendar before the website takes the first...">
+<meta property="og:image" content="https://danielle-lemons.github.io/img/danielle-lemons.jpg">
+<meta property="og:url" content="https://danielle-lemons.github.io/guide-online-booking-calendars-and-double-booked-hour.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://daniellelemons.com/#danielle-lemons",
+  "name": "Danielle Lemons",
+  "url": "https://daniellelemons.com/about",
+  "image": "https://danielle-lemons.github.io/img/danielle-lemons.jpg",
+  "jobTitle": "Vice President of Operations",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "DirecTech Connect",
+    "url": "https://directech.net"
+  },
+  "description": "Danielle Lemons is Vice President of Operations at DirecTech Connect in Nashville, Tennessee, with more than 20 years in technology operations.",
+  "email": "mailto:danielle@directech.net",
+  "telephone": "+1-866-832-7117 ext. 2104",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "TN",
+    "addressCountry": "US"
+  },
+  "knowsAbout": [
+    "Technology operations",
+    "Small business technology",
+    "Business phone systems",
+    "Managed IT services",
+    "Websites",
+    "Project delivery"
+  ],
+  "sameAs": [
+    "https://daniellelemons.com",
+    "https://www.linkedin.com/in/daniellelemons",
+    "https://www.facebook.com/TheDanielleLemons",
+    "https://www.instagram.com/thedaniellelemons",
+    "https://www.youtube.com/channel/UCyrebS2oYU86nHEijEp3sTA",
+    "https://www.flickr.com/photos/205092584@N04",
+    "https://www.pinterest.com/daniellelemons/",
+    "https://medium.com/@daniellelemons",
+    "https://www.scribd.com/document/1091079249/The-Small-Business-Technology-Guide-by-Danielle-Lemons-Free-Sample",
+    "https://directech.net/danielle-lemons/",
+    "https://photos.daniellelemons.com/",
+    "https://guide.daniellelemons.com/",
+    "https://danielle-lemons.github.io/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://danielle-lemons.github.io/guide-online-booking-calendars-and-double-booked-hour.html#article",
+  "headline": "Online Booking Calendars and the Double-Booked Hour, by Danielle Lemons",
+  "description": "A booking page that accepts appointments the calendar cannot honor creates an apology loop. Set the rules in the calendar before the website takes the first...",
+  "url": "https://danielle-lemons.github.io/guide-online-booking-calendars-and-double-booked-hour.html",
+  "mainEntityOfPage": "https://danielle-lemons.github.io/guide-online-booking-calendars-and-double-booked-hour.html",
+  "image": "https://danielle-lemons.github.io/img/danielle-lemons-headshot.jpg",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "author": {"@id": "https://daniellelemons.com/#danielle-lemons", "@type": "Person", "name": "Danielle Lemons", "url": "https://daniellelemons.com"},
+  "about": ["Online Booking", "Website Operations", "Scheduling", "Small Business Websites", "Customer Experience"]
+}
+</script>
+</head>
+<body>
+<header><nav><a href="index.html">Danielle Lemons</a><a href="about.html">About</a><a href="photos.html">Photos</a><a href="writing.html">Writing</a><a href="faq.html">FAQ</a><a href="services.html">Websites</a><a href="checklist.html">Checklist</a><a href="links.html">Links</a></nav>
+</header>
+<main>
+<h1>Online Booking Calendars and the Double-Booked Hour, by Danielle Lemons</h1>
+<p><img src="img/danielle-lemons-headshot.jpg" alt="Danielle Lemons, Vice President of Operations at DirecTech Connect, headshot" width="140" height="140" style="float:left;margin:0 16px 8px 0;border-radius:8px"></p>
+<p>A booking button on a website looks simple. A visitor picks a time, the appointment lands on the calendar and everyone is happy. In practice the button is connected to several places at once: the calendar, each staff member's availability, the travel time between jobs, the length of each service, the reminder message and the phone line. When one of those falls out of step, the result is a double-booked hour, a customer waiting in a parking lot or a technician who was never told about the visit. The website is not broken in the way a dead link is broken. It simply promised something the rest of the business could not deliver.</p>
+<p>Start with the calendar itself. Decide which calendar holds the truth. If the team uses one shared calendar, the booking tool should write to that calendar and read from it. If each technician keeps a personal calendar, the tool should check each one before it offers a time. Two calendars that do not talk to each other are the most common cause of duplicate bookings. Pick one source of truth, and make everything else read from it.</p>
+<h2>Set the service lengths honestly</h2>
+<p>A booking page is only as accurate as the times it offers. Measure how long each service takes in practice, including setup, cleanup and the drive to the site. A visit listed as thirty minutes that regularly runs forty-five will produce a stack of late arrivals. Write the real length into the service description and into the calendar block. If a job needs a second visit, book the second visit as its own appointment rather than hoping the first one stretches.</p>
+<h2>Build in buffers and blocked time</h2>
+<p>Leave gaps. A short buffer between appointments absorbs the small delays that happen every day. Block lunch, training and the time spent on calls with suppliers. Many booking tools allow recurring blocks, which keep the calendar honest without anyone remembering to add them by hand. Buffers look like lost capacity on paper. In practice they stop the cascade in which one late visit pushes back every visit that follows.</p>
+<h2>Control what the public can see</h2>
+<p>Decide what a visitor should see when they choose a time. Some businesses show every open slot. Others show only a short list of times that match the staff available that day. Consider whether the public should see the name of the technician, the service location or only a general window. Limit the view to what helps the customer decide, and keep internal notes out of the public description.</p>
+<h2>Make the confirmation do real work</h2>
+<p>The confirmation message is the first place a customer learns that the booking worked. Include the date, the time in the customer's time zone, the address or meeting link, the name of the business and the phone number to call if the plan changes. A reminder the day before reduces no-shows and gives the customer a chance to reschedule before the slot is lost. Test the messages from the customer's side. A confirmation with a blank time or a placeholder name undermines trust in the rest of the process.</p>
+<h2>Check the booking path from a phone</h2>
+<p>Once a month, book an appointment on a phone, as a new customer would. Choose the service, pick a time, complete the form and confirm that the event appears on the calendar. Then cancel it and confirm that the slot reopens. This short test catches the most common failures: a form that stops working in one browser, a time zone that shifts by an hour or a calendar that never updates after a change. Write down any problem. Running the test on the same day each month turns it into a routine rather than a special project.</p>
+<h2>Decide who handles changes</h2>
+<p>Every booking will eventually need a change. A customer will call to move a visit, a technician will need to swap a job, or the office will close early. Name the person who makes those changes and the place where they are made. If the phone line and the booking page are managed separately, the two will drift apart. The people who answer the phone should know how to find and update a booking, and the booking tool should show any notes they add.</p>
+<p>The booking button is a promise made on behalf of the whole office. Keep the calendar as the single source, set service times honestly, leave buffers, show the customer only what they need and test the path from a phone every month. A booking page that works is quiet. The customer gets the time they picked, the technician arrives on time, and nobody has to explain a double booking on the phone. For the page itself, the guide to <a href="https://daniellelemons.com/writing-what-to-put-on-your-homepage-above-the-fold">what to put on your homepage above the fold</a> explains how the booking call to action should sit alongside the rest of the page.</p>
+<p style="clear:both"></p>
+<figure style="margin:24px 0;max-width:360px"><img src="img/danielle-lemons-desk.webp" alt="Danielle Lemons, Vice President of Operations at DirecTech Connect, seated at her desk with a laptop" width="748" height="751" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px"><figcaption style="font-size:14px;color:#555">Danielle Lemons, Vice President of Operations at DirecTech Connect.</figcaption></figure>
+<p>More from Danielle on <a href="https://daniellelemons.com/writing">daniellelemons.com</a>. See all of Danielle's guides on the <a href="writing.html">writing page</a>.</p>
+
+<p><em>Danielle Lemons is Vice President of Operations at DirecTech Connect in Nashville, Tennessee. Read her <a href="https://daniellelemons.com/about">full biography</a>. Her web design business, <a href="https://daniellelemons.com">daniellelemons.com</a>, is woman-owned and veteran-owned.</em></p>
+</main>
+<footer>Danielle Lemons, Middle Tennessee. Email <a href="mailto:danielle@directech.net">danielle@directech.net</a> or call 866-832-7117 ext. 2104.</footer>
+</body>
+</html>
