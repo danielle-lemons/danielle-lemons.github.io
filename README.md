@@ -1,6 +1,6 @@
 # Danielle Lemons
 
-<img src="img/danielle-lemons-headshot.jpg" alt="Danielle Lemons, Vice President of Operations at DirecTech Connect, headshot" width="160">
+<img src="img/danielle-lemons-office-name-badge.jpg" alt="Danielle Lemons, Vice President of Operations at DirecTech Connect" width="120">
 
 Home page for Danielle Lemons, Vice President of Operations at DirecTech Connect in Nashville, Tennessee. Live at https://danielle-lemons.github.io/
 
