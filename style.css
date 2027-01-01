@@ -12,3 +12,5 @@ footer{padding:30px 20px 50px;color:#56627a;font:14px system-ui,sans-serif}
 
 .hero-fig{margin:0;flex:0 0 auto;width:300px;max-width:100%}.hero-fig .hero-photo{width:100%}.hero-fig figcaption{margin-top:8px;font-size:13px;line-height:1.4;text-align:center;color:#555}
 @media (max-width:640px){.hero-fig{width:100%;max-width:400px;margin:0 auto}}
+
+a{overflow-wrap:anywhere}
